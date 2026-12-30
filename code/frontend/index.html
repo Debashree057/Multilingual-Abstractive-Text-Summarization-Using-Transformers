@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Summarization App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 Text Summarization</h1>
+            <p class="subtitle">Transform long texts into concise summaries using AI</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <label for="input-text">Enter your text to summarize:</label>
+                <textarea 
+                    id="input-text" 
+                    placeholder="Paste or type your text here..."
+                    rows="10"
+                ></textarea>
+                
+                <div class="controls">
+                    <div class="control-group">
+                        <label for="max-length">Max Length:</label>
+                        <input type="number" id="max-length" value="130" min="30" max="500">
+                    </div>
+                    <div class="control-group">
+                        <label for="min-length">Min Length:</label>
+                        <input type="number" id="min-length" value="30" min="10" max="200">
+                    </div>
+                    <div class="control-group">
+                        <label for="language">Language:</label>
+                        <select id="language">
+                            <option value="">Select language</option>
+                            <option value="en">English</option>
+                            <option value="hi">Hindi</option>
+                            <option value="as">Assamese</option>
+                            <option value="bn">Bengali</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button id="summarize-btn" class="btn-primary">Summarize Text</button>
+            </div>
+
+            <div class="output-section">
+                <label for="output-text">Summary:</label>
+                <textarea 
+                    id="output-text" 
+                    placeholder="Your summary will appear here..."
+                    rows="10"
+                    readonly
+                ></textarea>
+                
+                <div class="loading" id="loading" style="display: none;">
+                    <div class="spinner"></div>
+                    <p>Generating summary...</p>
+                </div>
+
+                <div class="error" id="error" style="display: none;"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Powered by Google mT5 (google/mt5-small) via FastAPI</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

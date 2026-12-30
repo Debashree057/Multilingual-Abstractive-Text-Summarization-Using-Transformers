@@ -1,0 +1,3 @@
+This is a placeholder file in the frontend folder.
+All frontend files (HTML, CSS, JavaScript) are ready to use.
+
