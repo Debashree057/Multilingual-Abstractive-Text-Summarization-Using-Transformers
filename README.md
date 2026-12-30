@@ -1,14 +1,14 @@
 # Multilingual Abstractive Text Summarization Using Transformers
 
-![HTML](https://img.shields.io/badge/HTML-blue?style=for-the-badge)
-![CSS](https://img.shields.io/badge/CSS-darkgreen?style=for-the-badge)
-![JAVASCRIPT](https://img.shields.io/badge/JAVASCRIPT-grey?style=for-the-badge)
-![PYTHON](https://img.shields.io/badge/PYTHON-orange?style=for-the-badge)
+![HTML](https://img.shields.io/badge/HTML-blue?style=for-the-badge&logo=html)
+![CSS](https://img.shields.io/badge/CSS-darkgreen?style=for-the-badge&logo=css)
+![JAVASCRIPT](https://img.shields.io/badge/JAVASCRIPT-grey?style=for-the-badge&logo=javascript)
+![PYTHON](https://img.shields.io/badge/PYTHON-orange?style=for-the-badge&logo=python)
 ![FASTAPI](https://img.shields.io/badge/FASTAPI-red?style=for-the-badge)
 ![mT5-small](https://img.shields.io/badge/mT5-small-purple?style=for-the-badge)
-![HUGGING FACE](https://img.shields.io/badge/HUGGING%20FACE-gray?style=for-the-badge&logo=github)
+![HUGGING FACE](https://img.shields.io/badge/HUGGING%20FACE-gray?style=for-the-badge)
 ![PyTorch](https://img.shields.io/badge/PyTorch-teal?style=for-the-badge)
-![VISUAL STUDIO](https://img.shields.io/badge/VISUAL%20STUDIO-yellow?style=for-the-badge)
+![VISUAL STUDIO](https://img.shields.io/badge/VISUAL%20STUDIO-yellow?style=for-the-badge&logo=vscode)
 
 A web-based text summarization application that uses transformer-based Natural Language Processing (NLP) to generate concise, meaningful summaries from lengthy text. Developed using HTML, CSS, JavaScript, Python and FastAPI, the application integrates the **mT5-small multilingual transformer model** to explore abstractive summarization across multiple languages.
 
